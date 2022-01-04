@@ -1,3 +1,7 @@
+## Monday
+
+    First Day No Sync.
+
 ## Tuesday
 
 Jesus: 
