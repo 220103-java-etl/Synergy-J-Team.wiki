@@ -2,7 +2,7 @@
 
 Jesus: 
 
-J.D.:
+J.D:
 
 Jacarri:
 
