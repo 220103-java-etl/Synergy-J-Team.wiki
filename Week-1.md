@@ -1,6 +1,6 @@
 ## Monday
 
-    First Day No Sync.
+    First Day, No Sync.
 ## Tuesday
 
 Jesus: 
