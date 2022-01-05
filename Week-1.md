@@ -14,3 +14,17 @@ Johnathan: Yesterday: Set up work environmental workplace. Today: Take notes on 
 Brionna: Yesterday: Finish setting up the environmental workplace and studied for a couple of hours. Today: Planning on going over lectures and studying the notes from them. Issues: having issues with Revature connect and accessing it.
 
 Daniel: Yesterday: Setting Revature email and finished setting up an environmental workplace. Sent an email to IT for having problems with Revature Connect and email Today: Going over lecture and going over the notes for class. Issues: having issues with Revature connect and accessing it.
+
+## Wednesday
+
+Jesus: Yesterday: Set up Intellij dev environment. Set up Revature Email. Today: Work with Java. Roadblocks: Learning command line features.
+
+J.D:
+
+Jacarri: Yesterday: Went over yesterdays notes and learned Java features. Today: Get used to Java syntax and features, as well as command line Roadblocks: None so far.
+
+Johnathan: Yesterday: Reviewed Java material and Intellij features. Today: Run some Java applications. Roadblocks: None so far.
+
+Brionna: Yesterday: Setup Intellij and studied course material. Today: Practice more Java and learning ins and outs. Roadblocks: None.
+
+Daniel: Yesterday: Setup Git and Intellij. Today: Focus more on Java. Roadblocks: issue connecting Git bash and Git.
