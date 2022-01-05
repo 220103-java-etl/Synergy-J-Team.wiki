@@ -19,7 +19,7 @@ Daniel: Yesterday: Setting Revature email and finished setting up an environment
 
 Jesus: Yesterday: Set up Intellij dev environment. Set up Revature Email. Today: Work with Java. Roadblocks: Learning command line features.
 
-J.D:
+J.D: Yesterday: Went over notes and learned Java features and got familar with IntelliJ. Today: Work and learn Java. Issues: Connectivity issues with comptuer and resolving them.
 
 Jacarri: Yesterday: Went over yesterdays notes and learned Java features. Today: Get used to Java syntax and features, as well as command line Roadblocks: None so far.
 
