@@ -19,7 +19,7 @@ Daniel: Yesterday: Setting Revature email and finished setting up an environment
 
 Jesus: Yesterday: Set up Intellij dev environment. Set up Revature Email. Today: Work with Java. Roadblocks: Learning command line features.
 
-J.D: Yesterday: Went over notes and learned Java features and got familar with IntelliJ. Today: Work and learn Java. Issues: Connectivity issues with comptuer and resolving them.
+J.D: Yesterday: Went over notes and learned Java features and got familiar with IntelliJ. Today: Work and learn Java. Issues: Connectivity issues with computer and resolving them.
 
 Jacarri: Yesterday: Went over yesterdays notes and learned Java features. Today: Get used to Java syntax and features, as well as command line Roadblocks: None so far.
 
@@ -28,3 +28,17 @@ Johnathan: Yesterday: Reviewed Java material and Intellij features. Today: Run s
 Brionna: Yesterday: Setup Intellij and studied course material. Today: Practice more Java and learning ins and outs. Roadblocks: None.
 
 Daniel: Yesterday: Setup Git and Intellij. Today: Focus more on Java. Roadblocks: issue connecting Git bash and Git.
+
+## Thursday
+
+Jesus:Yesterday: Did the Hack challenges, learned about inheritance and polymorphism and looked at what polymorphism means. Today: Try to figure polymorphism. Roadblocks: No roadblocks 
+
+J.D.: Yesterday: Did the Hack challenge and studied on definitions and examples of OOP. Today: Try to cement my understanding of the different pillars of OOP and understand Java more. Roadblocks: Committing stuff to memory over repetition.
+
+Jacarri:Yesterday: We went over two of the four pillars of OOP and did the Hackman challenge. Looked up different variations of polymorphism and looked over if/else java. Today: Get a bit more of an understanding of constructors, operators, and polymorphism. Roadblocks: Writing the code on Intellij and writing it fluidly.
+
+Johnathan: Yesterday: Worked on some challenges in Hackman, tried to refresh Java knowledge. Today: Learn more Java. Roadblocks: Relearning Java.
+
+Brionna:Yesterday: Worked on the Hackman challenges and listened to the lecture. Learned about Polymorphism. Today: Get a better definition than one currently has for Polymorphism. Roadblocks: No roadblocks.
+
+Daniel: Yeesterday: Read more about the four pillars in OOP and did one exercise in the Hackman challenges. Today: Get a better understanding of Java  today. Roadblocks: Intellij.
