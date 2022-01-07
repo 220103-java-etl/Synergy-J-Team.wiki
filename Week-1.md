@@ -51,6 +51,8 @@ J.D.: Yesterday: Looked over the notes from the four pillars of OOP and understo
 
 Jacarri: Yesterday: Went over access modifiers, class, constructors, wrapper classes and went around a played around with Git and looked up videos on Constructors and how Wrapper classes to run fluently. Studied terminology about OOP. Today: Start trying to make a project so that can get more experience. Roadblocks: Terminology and setting up the code without making a mistake.
 
+Johnathan: Yesterday: Increased knowledge of the information that is was taught. Today: Taking notes over the lecture to better my understanding of the topic at hand. Roadblocks: None.
+
 Brionna: Yesterday: Paid attention to the lecture and took notes. Looked over it and applied it to the practice. Today: Pay attention to the lecture and take detailed notes. Practice more with Java. Roadblocks: None
 
 Daniel: Yesterday: Studying the four pillars of OOP. Today: Have a plan to recap the previous classes. Roadblocks: None.
