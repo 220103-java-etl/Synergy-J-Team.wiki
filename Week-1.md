@@ -41,4 +41,16 @@ Johnathan: Yesterday: Worked on some challenges in Hackman, tried to refresh Jav
 
 Brionna:Yesterday: Worked on the Hackman challenges and listened to the lecture. Learned about Polymorphism. Today: Get a better definition than one currently has for Polymorphism. Roadblocks: No roadblocks.
 
-Daniel: Yeesterday: Read more about the four pillars in OOP and did one exercise in the Hackman challenges. Today: Get a better understanding of Java  today. Roadblocks: Intellij.
+Daniel: Yesterday: Read more about the four pillars in OOP and did one exercise in the Hackman challenges. Today: Get a better understanding of Java today. Roadblocks: Intellij.
+
+## Friday
+
+Jesus: Yesterday: We learned more about Polymorphism, Constructors, Abstraction. Today: Practice more with Java and take a look at those definitions. Roadblocks: Abstraction.
+
+J.D.: Yesterday: Looked over the notes from the four pillars of OOP and understood the uses of Java. Today: Learn more about Java and understand the definitions more. Roadblocks: None
+
+Jacarri: Yesterday: Went over access modifiers, class, constructors, wrapper classes and went around a played around with Git and looked up videos on Constructors and how Wrapper classes to run fluently. Studied terminology about OOP. Today: Start trying to make a project so that can get more experience. Roadblocks: Terminology and setting up the code without making a mistake.
+
+Brionna: Yesterday: Paid attention to the lecture and took notes. Looked over it and applied it to the practice. Today: Pay attention to the lecture and take detailed notes. Practice more with Java. Roadblocks: None
+
+Daniel: Yesterday: Studying the four pillars of OOP. Today: Have a plan to recap the previous classes. Roadblocks: None.
