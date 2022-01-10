@@ -1,8 +1,12 @@
 ## Monday ##
-Jesus:
-James:
-Jacarri:
-Johnathan:
-Brionna:
-Daniel:
+James: Yesterday: Studied for QC and practiced inteliJ, took a look at the definitions to get them down. Today: Hopes to do well on their QC.  Roadblock: learning the ins and outs of the intelliJ software.
 
+Jacarri: Yesterday: Made flash card to memorize watch YouTube tutorials, made their own branch on git hub to try out some of the assignments. Today: Just to do well on the QC Roadblock: Definitions of key terms.
+
+Johnathan: Yesterday: He studied, went over last weeks topics. Today: Wants to do well in their QC and 1 on 1. Roadblock: None so far.
+
+Brionna: Yesterday: She studied the 4 pillars of Oop and polymorphism mostly. Today: She just wants to do well in QC. Roadblock: Nothing that she sees right now.
+
+Daniel: Yesterday: They did their assignments over gitbash, studied java concepts. Today: Is hopeful that their studying will pay off for QC. Roadblocks: When they did their assignment they were struggling to see if they were submitting the correct solution
+
+Jesus: Yesterday: Looked over my notes and created a branch to turn in assignments. Today: Hopeful of their QC. Roadblocks: struggles with recalling definitions
