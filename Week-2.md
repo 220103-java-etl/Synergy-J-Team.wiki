@@ -10,3 +10,17 @@ Brionna: Yesterday: She studied the 4 pillars of Oop and polymorphism mostly. To
 Daniel: Yesterday: They did their assignments over gitbash, studied java concepts. Today: Is hopeful that their studying will pay off for QC. Roadblocks: When they did their assignment they were struggling to see if they were submitting the correct solution
 
 Jesus: Yesterday: Looked over my notes and created a branch to turn in assignments. Today: Hopeful of their QC. Roadblocks: struggles with recalling definitions
+
+## Tuesday ##
+James: Yesterday: Went over the questions they missed yesterday. Today: James is striving to do better on the exam than the QC Roadblocks: None at the moment
+
+Jacarri: Yesterday: Went back over topics that they told him to review for the next QC. Today: Wants to get better at coding. Roadblocks: Terminology, needs to learn when to use the right coding keywords.
+
+Johnathan: Yesterday: Did some java exercises to refresh their skills. Today: Wants to do well on the quizes. Roadblocks: None his path is open to the bountiful fields of new knowledge.
+
+Brionna: Yesterday: They had their first QC and studied what they needed to work on. Today: Wants to do well on their quizzes. Roadblocks: No roadblocks, open for exploration.
+
+Daniel: Yesterday: Studies for todays quizzes. Today: After the quiz he wants to see what he needs to work on. Roadblocks: No roadblocks at the moment. 
+
+Jesus: Yesterday: Reviewed personal notes taken during the one-on-one. Today: Strive to pay full attention  during the lecture and take detailed notes. Roadblocks: Need to work on memorizing key concepts to bring them up quicker during interviews.
+
