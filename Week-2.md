@@ -24,3 +24,16 @@ Daniel: Yesterday: Studies for todays quizzes. Today: After the quiz he wants to
 
 Jesus: Yesterday: Reviewed personal notes taken during the one-on-one. Today: Strive to pay full attention  during the lecture and take detailed notes. Roadblocks: Need to work on memorizing key concepts to bring them up quicker during interviews.
 
+## Wednesday ##
+James: Yesterday: Went over his notes, did a little studying on the different apps we are going to use. Today: Hopes to understand todays concepts. Roadblocks: No roadblocks.
+
+Jacarri: Yesterday: Went over notes for variable scopes looked at some videos and looked over the project notes. Today: Wants to start working on their project. Roadblocks: Prepare for the next QC.
+
+Johnathan: Yesterday: Paid attention to lecture and look at the project requirements Today: Pay more attention to the lectures. Roadblocks: None at the moment.
+
+Brionna: Yesterday: Paid attention to lectures and started on their project. Today: Make sure they started right and pay more attention. Roadblock: not sure if they started the project right.
+
+Daniel: Yesterday: Read over the notes in git hub. Today: Wants to pay more attention to the lectures today to take better notes. Roadblocks: Has a problem opening up pdf files on git.
+
+Jesus: Yesterday: Created my own personal repository branch on git hub to turn in project one. Today: Want to look over yesterday notes while the instructor is in their meeting. Roadblocks: Need to find more time out of class reviewing notes.
+
