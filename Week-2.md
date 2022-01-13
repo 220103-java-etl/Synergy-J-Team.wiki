@@ -37,3 +37,16 @@ Daniel: Yesterday: Read over the notes in git hub. Today: Wants to pay more atte
 
 Jesus: Yesterday: Created my own personal repository branch on git hub to turn in project one. Today: Want to look over yesterday notes while the instructor is in their meeting. Roadblocks: Need to find more time out of class reviewing notes.
 
+## Thursday ##
+James: Yesterday: Went over the notes to memorize what he can. Today: Just make good notes and study for the upcoming QC. Roadblocks: Feels he is doing well at the moment. 
+
+Jacarri: Yesterday: Went over first weeks notes and made more flash cards for terminology. Today: Wants to start making the user class for their own project. Roadblocks: Remembering terms and how to explain it.
+
+Johnathan: Yesterday: Went over the notes and did some exercises. Today: Keep up with the note taking, start studying for QC. Roadblocks: None so far
+
+Brionna: Yesterday: She followed along with the instructors programing and then looked over their notes. Today: Follow along and keep up with the example programming. Roadblocks: No they are keeping up with the material
+
+Daniel: Yesterday: They went over the curriculum notes Today: Wants to focus more on the lecture: Roadblocks: Finds coding difficult needs to find more time to practice.
+
+Jesus: Yesterday: Kept up with the programing example, bought a new laptop to code on. Today: Want to look over the curriculum and take notes for the QC on Tuesday. Roadblocks: Need to practice how to divide the project into different package layers.
+
