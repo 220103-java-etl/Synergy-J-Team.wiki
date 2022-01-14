@@ -50,3 +50,16 @@ Daniel: Yesterday: They went over the curriculum notes Today: Wants to focus mor
 
 Jesus: Yesterday: Kept up with the programing example, bought a new laptop to code on. Today: Want to look over the curriculum and take notes for the QC on Tuesday. Roadblocks: Need to practice how to divide the project into different package layers.
 
+## Friday ##
+James: Yesterday: Studied over lecture and did some coding challenges to prep for Tuesday. Today: Wants to study more and code more. Roadblocks: No roadblocks the path is of knowledge is clear.
+
+Jacarri: Yesterday: Tried to make users for their own projects watched some YouTube tutorials. Today: Wants to get a deeper knowledge of the coding challenge and study for QC. Roadblocks: None today.
+
+Johnathan: Yesterday: Followed along with lecture and did the exercise. Today: Practice terms and prepare for coding challenge. Roadblocks: None today
+
+Brionna: Yesterday: Listened to lecture and tried to turn in their Covid results to ADP. Today: Need to e-mail HR to help them with their ADP problem, study for their test. Roadblocks: ADP login works on the browser but not on the APP.
+
+Daniel: Yesterday: Was trying to fix their code and practice more. Today: Wants to focus more on lecture and practice some of the assignments. Roadblocks: Writing code.
+
+Jesus: Yesterday: Paid attention to lecture and took notes. Today: Want to look over this weeks curriculum to study the functions that will be gone over during QC. Roadblock: Need to practice CRUD development.
+
