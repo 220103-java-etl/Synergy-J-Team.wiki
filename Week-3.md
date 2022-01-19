@@ -14,6 +14,17 @@ Johnathan Lee: Yesterday: Worked on coding challenge. Today: Pass coding challen
 
 ## Wednesday ##
 
+Brionna Franklin: Yesterday: QC and quizzes. Today: Follow lecture and AWS setup. Roadblocks: None so far.
+
+Jesus Mitchell Campos: Yesterday: studied and worked on QC. Today: Go over SQL and databases. Roadblocks: None right now.
+
+James Bowen: Yesterday: QC, Quizzes, reviewed AWS features. Today: Go over SQL, databases, AWS. Roadblocks: None so far.
+
+Daniel Hagos: Yesterday: Hackerrank challenges and QC. Today: Focus on AQS, SQL, databases. Roadblocks: None yet.
+
+Jacarri Claxton: Yesterday: Reviewed notes and QC debrief, went over Enums. Today: Focus on AWS, Databases, more coding practice. Roadblocks: None so far.
+
+Johnathan Lee: Yesterday: Went over quizzes and QC. Today: Follow along on AWS and database lecture. Roadblocks: None so far.
 ## Thursday ##
 
 ## Friday ##
