@@ -27,4 +27,14 @@ Jacarri Claxton: Yesterday: Reviewed notes and QC debrief, went over Enums. Toda
 Johnathan Lee: Yesterday: Went over quizzes and QC. Today: Follow along on AWS and database lecture. Roadblocks: None so far.
 ## Thursday ##
 
+Brionna Franklin: Yesterday: Got AWS login working and followed lecture for set up. Today: Follow along with the lecture. Roadblocks: Solved.
+
+Jesus Mitchell Campos: Yesterday: Followed guided lecture, reinstalled DBeaver. Today: Continue taking notes and learning about AWS. Roadblocks: No roadblocks.
+
+James Bowen: Yesterday: Went over notes for SQL and AWS. Today: Learn more about Java/PostgreSQL interaction. Roadblocks: None.
+
+Daniel Hagos: Yesterday: Reviewed databases/SQL/AWS. Today: Focus more on SQL lecture. Roadblocks: connectivity with AWS and DBeaver.
+
+Johnathan Lee: Yesterday: Followed along with AWS RDS/DBeaver set up. Today: Follow along with the lecture, learn to connect SQL to Java. Roadblocks: None so far.
+
 ## Friday ##
