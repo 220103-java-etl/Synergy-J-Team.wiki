@@ -38,3 +38,15 @@ Daniel Hagos: Yesterday: Reviewed databases/SQL/AWS. Today: Focus more on SQL le
 Johnathan Lee: Yesterday: Followed along with AWS RDS/DBeaver set up. Today: Follow along with the lecture, learn to connect SQL to Java. Roadblocks: None so far.
 
 ## Friday ##
+
+Brionna Franklin: Yesterday: Followed lecture, worked on project. Today: Keep up with lecture, work on coding challenge. Roadblocks: None.
+
+Jesus Mitchell Campos: Yesterday: Finished quiz. Today: Follow along with lecture, work on SQL/Java connections. Roadblocks: None today.
+
+James Bowen: Yesterday: Went over notes and lecture. Today: Catch up on previous days lecture and keep up with todays lecture. Roadblocks: None today.
+
+Daniel Hagos: Yesterday: Database exercises and followed lecture. Today: Focus more on the lecture. Roadblocks: None today.
+
+Jacarri Claxton: Yesterday: Connected database in Java, followed lecture. Today: Work on project and take coding challenge. Roadblocks: None today.
+
+Johnathan Lee: Yesterday: Kept up with lecture. Today: Work on project and coding challenge. Keep up with the lecture. Roadblocks: None so far.
