@@ -12,7 +12,7 @@ Jonathan: Yesterday I worked on the database project, Today I will do well on th
 
 Daniel: Yesterday I was studying for the Quiz, Today I will take notes on the lecture and get insight on the problem to get through the problems I am facing, and there are no roadblocks.
 
-#1/26/2022:
+## 1/26/2022:
 
 Jacarri: Last night I went over the notes and looked at a video on youtube with servlets to try to grab a better understanding of the topic. Looked over the HMTL examples dan posted and worked on the assignment he gave us. Today I want to go over my 1 on 1 with Dan and receive help with my DAOs with my project and the roadblocks I have been getting my project to have no errors and figuring out what the best solution is.
 
