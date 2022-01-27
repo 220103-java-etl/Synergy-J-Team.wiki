@@ -25,3 +25,17 @@ Brianna: Yesterday I did a lot of studying and working on my project. Today I wa
 Jonathan: Yesterday I worked on the project and followed along with the lecture. Today I'm going to work on the DAOs with the project. There are no roadblocks so far yet.
 
 Daniel: Yesterday I was working on my project. Today I want to continue working on my project. There are no roadblocks yet.
+
+## 1/27/2022:
+
+Jacarri: Yesterday I went over the servlet terminology and went over the life cycle of a servlet. I also went with dan on my 1 on 1 about my project and he helped me understand the roadblocks I had and I got through them. Also, I worked on the front-end of my project while still making sure the backend was getting ready to be tested. Today I want to have a fully functional backend that can pull data from the database and take good notes on the lectures. The only roadblocks I have are time and debugging my java program for small errors.
+
+Jesus: Yesterday I had my 1 on 1 with dan and showed him the project and he told me I'm making great progress today I want to work on my DAOs and make sure my database is working today take more notes and get a better understanding of servlets today.
+
+JD: yesterday, I worked on the project and worked on the servlet demo, and looked over the notes on the curriculum and the demos. Today I want to get the login function done with my project and finish understanding servlets. There are no roadblocks so far.
+
+Brianna: Yesterday, I had my one on one with dan and I mostly worked on my project. Today I want to do more work on my project and keep up with the lecture.
+
+Jonathan: Yesterday, I worked on the demos trying to figure out how servlets work, and worked on the project. Today, I want to work on the project more. The demo didn't work for the servlets for me so that was the only roadblock.
+
+Daniel: Yesterday, I worked on my project. Today I want to continue working on my project. No roadblocks were reported today as well.
