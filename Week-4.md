@@ -39,3 +39,17 @@ Brianna: Yesterday, I had my one on one with dan and I mostly worked on my proje
 Jonathan: Yesterday, I worked on the demos trying to figure out how servlets work, and worked on the project. Today, I want to work on the project more. The demo didn't work for the servlets for me so that was the only roadblock.
 
 Daniel: Yesterday, I worked on my project. Today I want to continue working on my project. No roadblocks were reported today as well.
+
+## 1/28/2022:
+
+Jacarri: Yesterday i had worked on my project making sure i can have time to test on the weekend and debug the code. Today i want to get more in-depth details about the cirriculum and study for the QC while also working on my project. The only roadblock is yesterday i missed an hour of lecture and demos due to an unforseen accident but its just playing catch-up but i will work hard to get back with the class.
+
+Jesus: Yesterday I worked on the project and finally got it to contact the front-end and back-end. Today I plan on writing more specific code for my project and no roadblocks so far.
+
+JD: Yesterday, I went over my notes and the cirricuylum and worked a bit on my project. Today i want to get through the day and study my cirriculum and there are no roadblocks.
+
+Brianna: Yesterday i worked on my project. Today im going to study and there are no current roadblocks.
+
+Jonathan: Yesterday i worked on the project. Today im going to work on the project and there are no roadblocks.
+
+Daniel: Yesterday i was trying to see how postman was working. I studied the cirriculum and today i want to work on my project and the roadblocks were my sublet and something about the connection wasn't working but ill work on getting that handled.
