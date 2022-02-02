@@ -22,3 +22,15 @@ Brionna: Yesterday: Worked on the project. Today: Keep working on the project. R
 
 Johnathan: Yesterday: Worked on the project. Today: Work on project. Roadblock: Time management.
 
+#  2/2/2022
+
+Jacarri: Yesterday: Watched the recording and worked on the project. Today: Keep working on the project and go over the orientation for the portfolio and get the project finished. Roadblocks: None.
+
+Jesus: Yesterday: Worked on the project, finished login and user table. Today: Get the reimbursement table to work. Roadblocks: Sending a variable to userspace.
+
+JD: Yesterday: Work on the project. Today: Work on the project to try and finish it. Roadblocks: Time management and coding bugs.
+
+Brionna: Yesterday: Worked on the project. Today: Work on project. Roadblocks: Time
+
+Johnathan: Yesterday: Worked on the project. Today: Study for tomorrow's QC and work on the project. Roadblock: None. 
+
