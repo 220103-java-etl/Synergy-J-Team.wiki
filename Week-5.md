@@ -34,3 +34,15 @@ Brionna: Yesterday: Worked on the project. Today: Work on project. Roadblocks: T
 
 Johnathan: Yesterday: Worked on the project. Today: Study for tomorrow's QC and work on the project. Roadblock: None. 
 
+#  2/3/2022
+
+Jacarri: Yesterday: Coaching session and learned how to break down the code. What steps to take to get more out of coding. Went over my project with HTML, and JSON. Today: Hopefully have a working front end. Roadblocks: Make sure everything is connected to the database.
+
+Jesus: Yesterday: Worked on the project. Got working HTML form and database. Today: Work on JavaScript for the project. Roadblocks: JavaScript.
+
+JD: Yesterday: Worked on the project. Got it connected to the database. Worked on JavaScript, HTML, and Servlets. Today: Complete project. Roadblocks: Servlets
+
+Brionna: yesterday: worked on project today: work on project roadblocks: time
+
+Johnathan: Yesterday: Worked on the project, specifically making it where the finance manager can approve requests. Today: Study for QC today. Roadblocks: None. 
+
