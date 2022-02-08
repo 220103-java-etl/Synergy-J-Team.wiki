@@ -9,3 +9,13 @@ Jonathan: Yesterday I relaxed and glanced over the curriculum. Today I want to r
 Brianna: Yesterday I looked over the curriculum. Today I want to keep up with the lectures. There are no roadblocks.
 
 Jacarri: Yesterday I went back over the notes taken from QC and looked at some videos over some concepts I was confused on. Today I want to get further knowledge of the topics taught today and work diligently on the note-taking. There are no roadblocks.
+
+# Tuesday 02/8/2022
+
+JD: Worked on their project 1 and looked over their notes. Will continue to work on their project today. Currently has no roadblocks, their path towards knowledge is open and clear.
+
+Jacarri: They worked on their project 1 and watched videos on what is a thread class and when to use it. Today they are looking forward to meeting with the client and asking them questions. Roadblock today they are facing is that their power randomly goes out.
+
+Jonathan: Followed along with the lecture and took notes. Goals for today is to take more notes to stay ahead. Currently has no roadblocks, his run way is clear for the plane of knowledge.
+
+Jesus: Yesterday I took notes and looked over las weeks curriculum to better understand Java Script and JSON file distribution through HTTP. Today I look forward to meeting the client and asking them many questions. No roadblocks currently.
