@@ -27,3 +27,5 @@ Jonathan: Yesterday they followed the lecture and took notes. Today they plan to
 Jacarri: Continued to work on project 1 and looked over the curriculum. Today they want to focus more on the lecture and take better notes. They are facing no roadblocks in their road of knowledge.
 
 Jesus: Yesterday I just paid attention to lecture and took notes on Selenium. Today I need to go over the project 2 rubric and undertand what it desired of us. 
+
+J.D: They went over the hacker rank challenge and notes. Today they plan on working on their project 1 which is due on Friday. Thry currently have no roadblocks in their way.
