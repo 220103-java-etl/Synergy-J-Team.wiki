@@ -19,3 +19,11 @@ Jacarri: They worked on their project 1 and watched videos on what is a thread c
 Jonathan: Followed along with the lecture and took notes. Goals for today is to take more notes to stay ahead. Currently has no roadblocks, his run way is clear for the plane of knowledge.
 
 Jesus: Yesterday I took notes and looked over las weeks curriculum to better understand Java Script and JSON file distribution through HTTP. Today I look forward to meeting the client and asking them many questions. No roadblocks currently.
+
+#Wednesday 02/9/2022
+
+Jonathan: Yesterday they followed the lecture and took notes. Today they plan to follow along, take notes and start thinking about project 2. No Roadblocks currently.
+
+Jacarri: Continued to work on project 1 and looked over the curriculum. Today they want to focus more on the lecture and take better notes. They are facing no roadblocks in their road of knowledge.
+
+Jesus: Yesterday I just paid attention to lecture and took notes on Selenium. Today I need to go over the project 2 rubric and undertand what it desired of us. 
