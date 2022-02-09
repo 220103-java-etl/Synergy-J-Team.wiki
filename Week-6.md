@@ -20,7 +20,7 @@ Jonathan: Followed along with the lecture and took notes. Goals for today is to 
 
 Jesus: Yesterday I took notes and looked over las weeks curriculum to better understand Java Script and JSON file distribution through HTTP. Today I look forward to meeting the client and asking them many questions. No roadblocks currently.
 
-#Wednesday 02/9/2022
+# Wednesday 02/9/2022
 
 Jonathan: Yesterday they followed the lecture and took notes. Today they plan to follow along, take notes and start thinking about project 2. No Roadblocks currently.
 
