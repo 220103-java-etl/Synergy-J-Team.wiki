@@ -4,7 +4,7 @@ JD: Yesterday I studied the curriculum for last week. Today I want a fresh start
 
 Jesus: Yesterday I relaxed and glanced over the curriculum. Today I want to review the js and look over it again. There are no roadblocks today.
 
-Jonathan: Yesterday I relaxed and glanced over the curriculum. Today I want to review js and get a better understanding of it. There are no roadblocks today.
+Johnathan: Yesterday I relaxed and glanced over the curriculum. Today I want to review js and get a better understanding of it. There are no roadblocks today.
 
 Brianna: Yesterday I looked over the curriculum. Today I want to keep up with the lectures. There are no roadblocks.
 
@@ -16,13 +16,13 @@ JD: Worked on their project 1 and looked over their notes. Will continue to work
 
 Jacarri: They worked on their project 1 and watched videos on what is a thread class and when to use it. Today they are looking forward to meeting with the client and asking them questions. Roadblock today they are facing is that their power randomly goes out.
 
-Jonathan: Followed along with the lecture and took notes. Goals for today is to take more notes to stay ahead. Currently has no roadblocks, his run way is clear for the plane of knowledge.
+Johnathan: Followed along with the lecture and took notes. Goals for today is to take more notes to stay ahead. Currently has no roadblocks, his run way is clear for the plane of knowledge.
 
 Jesus: Yesterday I took notes and looked over las weeks curriculum to better understand Java Script and JSON file distribution through HTTP. Today I look forward to meeting the client and asking them many questions. No roadblocks currently.
 
 # Wednesday 02/9/2022
 
-Jonathan: Yesterday they followed the lecture and took notes. Today they plan to follow along, take notes and start thinking about project 2. No Roadblocks currently.
+Johnathan: Yesterday they followed the lecture and took notes. Today they plan to follow along, take notes and start thinking about project 2. No Roadblocks currently.
 
 Jacarri: Continued to work on project 1 and looked over the curriculum. Today they want to focus more on the lecture and take better notes. They are facing no roadblocks in their road of knowledge.
 
