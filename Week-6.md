@@ -30,7 +30,7 @@ Jesus: Yesterday I just paid attention to lecture and took notes on Selenium. To
 
 J.D: They went over the hacker rank challenge and notes. Today they plan on working on their project 1 which is due on Friday. They currently have no roadblocks in their way.
 
-# Thursday
+# Thursday 02/10/2022
 
 JD: Yesterday worked on project 1. Today he is meeting with our instructor Dan, so that he can look over his DAO. Current roadblock is completing Project 1 by the due date.
 
@@ -39,3 +39,13 @@ Jacarri: Yesterday they worked on their reimbursement Dao. Today they want to fi
 Johnathan: Kept up with lecture and took notes. Today plans on studying for the QC coming up today. Need to look over some of the previous concepts.
 
 Jesus: Yesterday I took notes on selenium and looked over the JavaScript notes from the previous week. Today I hope to do well enough on the QC. Currently no roadblocks.
+
+# Friday 02/11/2022
+
+JD: Yesterday they worked on their project and studied after QC. Today their goal is to finish the project. Roadblocks is finishing project 1.
+
+Jacarri: Yesterday they worked on their project and took notes on the curriculum. Today they hope to do well on their project 1 demonstration. Roadblocks they have are figuring out how to make their user DAO work.
+
+Johnathan: Yesterday they studied for QC. Today they want to try out hibernate more since they never used it before. Currently they are facing no roadblocks.
+
+Jesus: Yesterday I took notes on hibernate and how to automate databases. Today I look forward to lecture and looking back over the curriculum. Currently no roadblocks.
