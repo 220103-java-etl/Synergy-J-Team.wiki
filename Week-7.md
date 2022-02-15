@@ -1,4 +1,4 @@
-# # Monday 2/14/2022
+# Monday 2/14/2022
 
 Jesus: Yesterday I looked over the notes. Today I want to do well on my 1 on 1 and there are no roadblocks.
 
@@ -7,3 +7,13 @@ JD: Yesterday I studied my notes. Today I want to do well on the 1 on 1 and the 
 Jonathan: Yesterday I studied my notes. Today I want to follow along with the lecture and do well on the 1 on 1 and there are no roadblocks.
 
 Jacarri: Yesterday I reviewed notes on last week's curriculum and watched some videos on HTML and JS. Today I want to perform well on my 1 on 1 and do great on the Quiz. There are no roadblocks today.
+
+# Tuesday 2/15/2022
+
+Jesus: Yesterday I passed my Quiz and I had a great mock interview. Today I want to finish the mock data and follow along with the lecture.
+
+JD: Yesterday I worked on an example from yesterday and conducted my 1 on 1 and studied the notes from yesterday. Today I want to study the notes and prepare for QC. There are no roadblocks.
+
+Jonathan: Yesterday I studied for QC and conducted my 1 on 1 mock interview. Today I was to study for the QC today and follow along with the lecture and there are no roadblocks to report today.
+
+Jacarri: Yesterday I had my 1 on 1 mock interview and got great pointers to focus on for the next upcoming one and some more resources to further develop my responses. Also, I passed my Quiz which I was so happy about. Today I want to study for QC work on my presentation for my Mock interviews and review the topics we go over this week. There are no roadblocks today.
