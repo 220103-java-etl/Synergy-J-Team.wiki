@@ -17,3 +17,13 @@ JD: Yesterday I worked on an example from yesterday and conducted my 1 on 1 and 
 Jonathan: Yesterday I studied for QC and conducted my 1 on 1 mock interview. Today I was to study for the QC today and follow along with the lecture and there are no roadblocks to report today.
 
 Jacarri: Yesterday I had my 1 on 1 mock interview and got great pointers to focus on for the next upcoming one and some more resources to further develop my responses. Also, I passed my Quiz which I was so happy about. Today I want to study for QC work on my presentation for my Mock interviews and review the topics we go over this week. There are no roadblocks today.
+
+# Wedensday 2/16/2022
+
+Jesus: Yesterday I worked on the mock data. Today I plan on doing well on QC and there are no roadblocks.
+
+JD: Yesterday I studied for QC and went over the curriculum for this week. Today I want to do well on QC and there are no roadblocks to report today.
+
+Jonathan: Yesterday I went over this weeks' content. Today I want to study for QC and there are no roadblocks.
+
+Jacarri: Yesterday I reviewed last week's content to prep for QC. I looked over the demos that were demonstrated yesterday as well. Today I want to do well on the QC and get a better understanding of Spring. There are no roadblocks to report today.
