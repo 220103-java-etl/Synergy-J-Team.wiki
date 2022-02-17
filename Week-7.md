@@ -27,3 +27,13 @@ JD: Yesterday I studied for QC and went over the curriculum for this week. Today
 Jonathan: Yesterday I went over this weeks' content. Today I want to study for QC and there are no roadblocks.
 
 Jacarri: Yesterday I reviewed last week's content to prep for QC. I looked over the demos that were demonstrated yesterday as well. Today I want to do well on the QC and get a better understanding of Spring. There are no roadblocks to report today.
+
+# Thursday 2/17/2022
+
+Jesus: Yesterday I finished setting up the mock data for the project and I worked through accents on roman characters and all I got to do is mess it up. Today I want to mess up 150 rows and focus on the lecture today and there are no roadblocks.
+
+JD: Yesterday I went over the notes and the questions from the QC yesterday and the curriculum and Today I want to follow along attentively on the lecture and gain more understanding of Spring and there are no roadblocks today.
+
+Jonathan: Yesterday I studied for QC and followed along with the lecture. Today I going to follow along with the lecture attentively and there are no roadblocks.
+
+Jacarri: Yesterday I studied for QC and focused on the lectures and followed along with the demos and reviewed the material. Today I want to follow along with demos gain more information on Spring and be able to work on the project today.There are no roadblocks today.
