@@ -36,4 +36,14 @@ JD: Yesterday I went over the notes and the questions from the QC yesterday and 
 
 Jonathan: Yesterday I studied for QC and followed along with the lecture. Today I going to follow along with the lecture attentively and there are no roadblocks.
 
-Jacarri: Yesterday I studied for QC and focused on the lectures and followed along with the demos and reviewed the material. Today I want to follow along with demos gain more information on Spring and be able to work on the project today.There are no roadblocks today.
+Jacarri: Yesterday I studied for QC and focused on the lectures and followed along with the demos and reviewed the material. Today I want to follow along with demos gain more information on Spring and be able to work on the project today. There are no roadblocks today.
+
+# Friday 2/18/2022
+
+Jesus: Yesterday I turned in the dirty data. Today I plan on taking some notes and taking it easy today.
+
+JD: Yesterday I went over notes and the demos for the class. Today I plan on understanding the review and there are no roadblocks.
+
+Jonathan: Yesterday I followed along with the demo and took some mental notes. Today I will keep following along with the notes and watch some of the resources he posted. There are no roadblocks. 
+
+Jacarri: Yesterday I followed along with the demo and played around with the information to add mock data and test it with postman. Today I want to get a great review of the material and be able to work hard on Project 2 and watch some of the resources provided. There are no roadblocks today.
