@@ -18,5 +18,13 @@ Jonathan: Yesterday: Studied for the 1 on 1's. Today: Study for QC and work on t
 
 Jacarri: Yesterday: Worked on project 2 skeleton and framework, studied Spring, and study for QC. Today: Do well on QC, work on Project 2, and listen to lectures. Roadblocks: none.
 
+# Wednesday 2/23/2022
+
+Jacarri: Yesterday they studied the QC and reviewed notes. Today they are going over Charge AS in order to implement it into the group project. They have no roadblocks currently.
+
+Johnathan: Yesterday they studied for QC. They plan and on working on the group project today. They are experiencing no roadblocks currently.
+
+Jesus: Yesterday I studied the ETL notes. Today I plan on looking over the curriculum in order to learn new concepts. I have no roadblocks.
+
 
 
