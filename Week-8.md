@@ -26,7 +26,7 @@ Johnathan: Yesterday they studied for QC. They plan and on working on the group 
 
 Jesus: Yesterday I studied the ETL notes. Today I plan on looking over the curriculum in order to learn new concepts. I have no roadblocks.
 
-# Wednesday 2/24/2022
+# Thursday 2/24/2022
 
 Jesus: Yesterday: Worked on the project and made some progress with the project. Today: Take some notes over Talend and Chart.js. Roadblocks: none.
 
