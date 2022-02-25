@@ -36,5 +36,15 @@ Johnathan: Yesterday: Worked on the project. Today: Learn more about the dimensi
 
 Jacarri: Yesterday: Looking over chart.js and Talend, went over different resources to implement Spring. Today: Look over Talend to implement in the project. Roadblocks: None
 
+# Friday 2/25/2022
+
+Jesus: Yesterday: Took notes on Talend, set up background check appointment. Today: Finish Background Check and take notes. Roadblocks:
+
+JD: Yesterday: Rewatched videos on Talend, finished Portfolio and set up for working on Background Check. Today: Take notes on Talend. Roadblocks: none
+
+Johnathan: Yesterday: Went over the demo for Talend. Today: Focus on better understanding Talend. Roadblocks: New technology.
+
+Jacarri: Yesterday: Followed along with a video of the lecture, went over curriculum. Today: Get Screening done and follow along with the lecture. Roadblocks: None.
+
 
 
