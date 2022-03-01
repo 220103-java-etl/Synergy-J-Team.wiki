@@ -6,4 +6,14 @@ Jacarri Claxton: Yesterday: Studied for quiz as well. Reviewed curriculum. Today
 
 Jesus Campos: Yesterday: Worked on login and registration. Connected to DB. Today: Take good notes on lecture and quiz material. Roadblocks: None so far.
 
-Johnathan Lee: Yesterday: Reviewed Talend material and quiz review. Today: Work on project 2 Talend. Roadblocks None.
+Johnathan Lee: Yesterday: Reviewed Talend material and quiz review. Today: Work on project 2 Talend. Roadblocks: None so far.
+
+# Tuesday 2/29/22
+
+James Bowen: Yesterday: Worked on project 2 CSS and studied for QC. Today: Do well on QC and finish project 2 duties. Roadblocks: None so far.
+
+Jesus Campos: Yesterday: Client drug test and work history completion. Today: Study and do well on QC. Roadblocks: None so far.
+
+Jacarri Claxton: Yesterday: Worked on project 2 Talend. Today: Study for QC, work on project 2. Roadblocks: None so far.
+
+Johnathan Lee: Yesterday: Worked on cleaning project 2 data in Talend. Today: Study for QC, finish cleaning data and work on marketing questions. Roadblocks: None so far.
