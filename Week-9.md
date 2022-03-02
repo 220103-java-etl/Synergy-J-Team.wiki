@@ -17,3 +17,13 @@ Jesus Campos: Yesterday: Client drug test and work history completion. Today: St
 Jacarri Claxton: Yesterday: Worked on project 2 Talend. Today: Study for QC, work on project 2. Roadblocks: None so far.
 
 Johnathan Lee: Yesterday: Worked on cleaning project 2 data in Talend. Today: Study for QC, finish cleaning data and work on marketing questions. Roadblocks: None so far.
+
+# Wednesday 3/1/22
+
+James Bowen: Yesterday: Worked on project 2 chartJS. Today: Get charts working and shown in html. Roadblocks: None so far.
+
+Jesus Campos: Yesterday: Looked through Talend portion of project. Today: Take notes and help out on project 2. Roadblocks: None so far.
+
+Jacarri Claxton: Yesterday: Worked on sorting data for marketing questions project 2. Today: Learn devops and work on project. Roadblocks: None so far.
+
+Johnathan Lee: Yesterday: Worked on marketing questions for project 2. Today: Work on project 2. Roadblocks: Figuring out how to differentiate clean data from dirty data for market questions.
