@@ -30,7 +30,7 @@ Johnathan Lee: Yesterday: Worked on marketing questions for project 2. Today: Wo
 
 # Thursday 3/2/22
 
-James Bowen: Yesterday:
+James Bowen: Yesterday: Worked on ChartJS and visual data. Today: Studying for 1 on 1's and fixing project 2. Roadblocks: Github issues.
 
 Jesus Campos: Yesterday: Project 2 controllers and ChartJS. Today: Add more controllers and front end work. Roadblocks: None.
 
