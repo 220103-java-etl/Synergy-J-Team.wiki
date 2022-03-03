@@ -27,3 +27,13 @@ Jesus Campos: Yesterday: Looked through Talend portion of project. Today: Take n
 Jacarri Claxton: Yesterday: Worked on sorting data for marketing questions project 2. Today: Learn devops and work on project. Roadblocks: None so far.
 
 Johnathan Lee: Yesterday: Worked on marketing questions for project 2. Today: Work on project 2. Roadblocks: Figuring out how to differentiate clean data from dirty data for market questions.
+
+# Thursday 3/2/22
+
+James Bowen: Yesterday:
+
+Jesus Campos: Yesterday: Project 2 controllers and ChartJS. Today: Add more controllers and front end work. Roadblocks: None.
+
+Jacarri Claxton: Yesterday: Marketing questions and how to answer them. Today: Work on 1 on 1 and presentations. Roadblocks: None to report.
+
+Johnathan Lee: Yesterday: Worked on marketing questions. Today: Work on 1 on 1 and finishing questions for p2. Roadblocks: None.
